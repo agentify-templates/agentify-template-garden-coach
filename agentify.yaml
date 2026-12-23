@@ -1,0 +1,14 @@
+# Agentify starter: Personal gardening coach (https://agentify.fyi/templates/garden-coach)
+# runsOn: agentcore
+# channels: telegram
+# The system prompt is filled in by Agentify when you create the project from the template.
+version: "1"
+name: "Personal gardening coach"
+framework: openclaw
+config:
+  agentSlug: garden-coach
+model:
+  provider: bedrock-default
+  modelId: us.anthropic.claude-haiku-4-5-20251001-v1:0
+prompts:
+  system: ""
